@@ -1,0 +1,6 @@
+{
+  "name": "QueueLess",
+  "description": "Book • Track • Skip the Queue. Smart digital queue management platform concept designed to reduce long waiting lines across hospitals, banks, clinics, and government offices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
