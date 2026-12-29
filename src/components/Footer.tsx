@@ -30,9 +30,9 @@ export function Footer({ onNavigate }: FooterProps) {
   };
 
   return (
-    <footer className="bg-[#0B1E36] text-white">
+    <footer className="bg-[#0A4843] text-[#F7F9F1]">
       <div className="max-w-6xl mx-auto px-5 sm:px-8 pt-16 pb-12">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/15">
           {/* Brand column */}
           <div className="md:col-span-5">
             <a
@@ -46,11 +46,7 @@ export function Footer({ onNavigate }: FooterProps) {
             >
               <QueueLessLogo variant="light" />
             </a>
-            <p className="mt-4 text-sm font-medium text-[#2DD4BF]">
-              Book <span aria-hidden="true" className="mx-1.5 text-slate-500">•</span> Track{' '}
-              <span aria-hidden="true" className="mx-1.5 text-slate-500">•</span> Skip the Queue
-            </p>
-            <p className="mt-4 text-sm text-slate-300 leading-relaxed max-w-sm">
+            <p className="mt-5 text-sm text-[#DCE9E5] leading-relaxed max-w-sm">
               A smart digital queue management platform concept being prepared for presentation to the National Incubation Center (NIC). Not officially affiliated with or partnered with NIC.
             </p>
           </div>
@@ -64,7 +60,7 @@ export function Footer({ onNavigate }: FooterProps) {
                   <button
                     type="button"
                     onClick={() => onNavigate(link.id)}
-                    className="text-sm text-slate-300 hover:text-[#2DD4BF] transition-colors cursor-pointer"
+                    className="text-sm text-[#DCE9E5] hover:text-[#B2D3CD] transition-colors cursor-pointer"
                   >
                     {link.label}
                   </button>
@@ -76,14 +72,14 @@ export function Footer({ onNavigate }: FooterProps) {
           {/* Contact & Social column */}
           <div className="md:col-span-4">
             <h3 className="text-sm font-semibold text-white mb-4">Connect</h3>
-            <div className="flex items-start gap-2.5 text-sm text-slate-300 leading-relaxed">
-              <Mail className="w-4 h-4 text-[#2DD4BF] shrink-0 mt-1" />
+            <div className="flex items-start gap-2.5 text-sm text-[#DCE9E5] leading-relaxed">
+              <Mail className="w-4 h-4 text-[#B2D3CD] shrink-0 mt-1" />
               <span>
                 Customer inquiries and business partnership requests can be submitted via the{' '}
                 <button
                   type="button"
                   onClick={() => onNavigate('contact')}
-                  className="text-[#2DD4BF] hover:underline cursor-pointer"
+                  className="text-[#B2D3CD] hover:underline cursor-pointer"
                 >
                   contact form
                 </button>
@@ -99,7 +95,7 @@ export function Footer({ onNavigate }: FooterProps) {
                   onClick={() => handleSocialClick(label)}
                   aria-label={`${label} (coming soon)`}
                   title={`${label} — coming soon`}
-                  className="w-10 h-10 rounded-lg bg-white/[0.06] border border-white/10 hover:border-[#2DD4BF]/50 hover:text-[#2DD4BF] text-slate-300 flex items-center justify-center transition-colors cursor-pointer"
+                  className="w-10 h-10 rounded-lg bg-white/[0.06] border border-white/15 hover:border-[#B2D3CD]/60 hover:text-[#B2D3CD] text-[#DCE9E5] flex items-center justify-center transition-colors cursor-pointer"
                 >
                   <Icon className="w-4 h-4" />
                 </button>
@@ -107,7 +103,7 @@ export function Footer({ onNavigate }: FooterProps) {
             </div>
 
             {notice && (
-              <p className="mt-3 text-xs text-[#CCFBF1]" role="status">
+              <p className="mt-3 text-xs text-[#E6F0EC]" role="status">
                 {notice}
               </p>
             )}
@@ -115,7 +111,7 @@ export function Footer({ onNavigate }: FooterProps) {
         </div>
 
         {/* Clean copyright bar — strictly no founding year and no fabricated status telemetry */}
-        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
+        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[#B2C9C3]">
           <p>© QueueLess. All rights reserved.</p>
           <p>Free online token bookings initially · No payment processing</p>
         </div>

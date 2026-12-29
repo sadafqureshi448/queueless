@@ -14,12 +14,12 @@ export function SmartImage({ src, alt, className = '', fallbackTitle = 'QueueLes
   if (hasError) {
     return (
       <div
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#F3F6F8] to-[#E2E8F0] text-[#0B1E36] p-6 ${className}`}
+        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#EEF2EA] to-[#D5E0D9] text-[#146A62] p-6 ${className}`}
         role="img"
         aria-label={alt}
       >
-        <Layers className="w-8 h-8 text-[#0D9488] mb-2" strokeWidth={1.75} />
-        <span className="text-sm font-medium text-[#0B1E36]/80 text-center">{fallbackTitle}</span>
+        <Layers className="w-8 h-8 text-[#146A62] mb-2" strokeWidth={1.75} />
+        <span className="text-sm font-medium text-[#146A62]/80 text-center">{fallbackTitle}</span>
       </div>
     );
   }

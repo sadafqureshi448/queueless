@@ -21,7 +21,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#0B1E36]">
+    <div className="min-h-screen flex flex-col bg-[#F7F9F1] text-[#2D3D3A]">
       <Navbar onNavigate={scrollToSection} />
       <main className="flex-1">
         <HeroSection
